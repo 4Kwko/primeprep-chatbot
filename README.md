@@ -15,7 +15,7 @@ Um atendimento por menus para responder dúvidas sobre um curso preparatório mi
 
 Na estruturação da Prime Prep, fiquei responsável pela parte administrativa, pelo site e pela presença digital. O chatbot foi desenvolvido para reunir as informações do curso em um atendimento acessível pelo Instagram e organizar o cadastro de quem demonstrasse interesse.
 
-O projeto educacional está em pausa porque não encontramos um espaço físico para as aulas. Este repositório apresenta o código e uma demonstração local do fluxo; não há uma operação comercial ativa ou métricas de atendimento publicadas aqui.
+O chatbot funciona no Instagram. O projeto educacional está em pausa porque não encontramos um espaço físico para as aulas. Este repositório apresenta o código e uma demonstração local do fluxo; não há uma operação comercial ativa ou métricas de atendimento publicadas aqui.
 
 ## O que dá para examinar
 

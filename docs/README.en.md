@@ -13,7 +13,7 @@ A menu-based chatbot for a military entrance exam preparation course. It answers
 
 ## Context
 
-I developed this chatbot while setting up Prime Prep, where I also handled administration, the website and digital presence. The education venture is currently on hold because suitable classroom space could not be secured. This repository provides the code and a local demonstration; it does not claim an active commercial deployment or published usage metrics.
+I developed this chatbot while setting up Prime Prep, where I also handled administration, the website and digital presence. The chatbot works on Instagram. The education venture is currently on hold because suitable classroom space could not be secured. This repository provides the code and a local demonstration; it does not claim an active commercial deployment or published usage metrics.
 
 ## Try the conversation locally
 
