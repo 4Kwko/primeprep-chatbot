@@ -8,6 +8,9 @@ Um atendimento por menus para responder dúvidas sobre um curso preparatório mi
 
 [Testar localmente](#teste-o-fluxo-sem-instagram) · [Arquitetura](docs/architecture.md) · [Configurar Instagram](docs/setup.md) · [English](docs/README.en.md)
 
+<img src="docs/assets/conversation.png" width="100%" alt="Conversa em duas partes. A pessoa diz oi, escolhe Matrícula no menu e responde nome, idade, cidade e concurso. O bot mostra o resumo e pede para confirmar, refazer ou cancelar." />
+<p align="center"><sub>Textos gerados pelo próprio bot em <code>demo.py</code>, com dados fictícios. O visual foi montado para esta página.</sub></p>
+
 ## Por que construí
 
 Na estruturação da Prime Prep, fiquei responsável pela parte administrativa, pelo site e pela presença digital. O chatbot foi desenvolvido para reunir as informações do curso em um atendimento acessível pelo Instagram e organizar o cadastro de quem demonstrasse interesse.

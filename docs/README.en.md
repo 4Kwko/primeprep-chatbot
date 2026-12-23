@@ -8,6 +8,9 @@ A menu-based chatbot for a military entrance exam preparation course. It answers
 
 [Português](../README.md) · [Architecture](architecture.md) · [Instagram setup](setup.md)
 
+<img src="assets/conversation.png" width="100%" alt="A conversation in Portuguese, in two parts. The person says hi, picks Enrollment from the menu and gives name, age, city and target exam. The bot shows a summary and asks to confirm, redo or cancel." />
+<p align="center"><sub>Messages produced by the bot itself in <code>demo.py</code>, with fictional data. The layout was made for this page.</sub></p>
+
 ## Context
 
 I developed this chatbot while setting up Prime Prep, where I also handled administration, the website and digital presence. The education venture is currently on hold because suitable classroom space could not be secured. This repository provides the code and a local demonstration; it does not claim an active commercial deployment or published usage metrics.
