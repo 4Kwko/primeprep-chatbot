@@ -1,4 +1,4 @@
-<img src="docs/assets/cover.svg" width="100%" alt="Prime Prep. Atendimento no Instagram, do primeiro contato ao cadastro de interessados." />
+<img src="docs/assets/cover.svg" width="100%" alt="Chatbot Prime Prep. Python, Instagram API." />
 
 # Prime Prep · Chatbot para Instagram
 
@@ -125,4 +125,4 @@ Os testes usam dados fictícios e chamadas HTTP interceptadas. Não validam perm
 
 [João Montagner](https://github.com/4Kwko) · [LinkedIn](https://www.linkedin.com/in/jo%C3%A3o-montagner-704aa92b5/)
 
-Desenvolvimento de sistemas, automações e integrações. A lógica original do chatbot permanece em `main.py`; a demonstração facilita sua avaliação local.
+Vídeo, inglês e automação. A lógica original do chatbot permanece em `main.py`; a demonstração facilita sua avaliação local.

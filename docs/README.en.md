@@ -1,4 +1,4 @@
-<img src="assets/cover.svg" width="100%" alt="Prime Prep. Instagram inquiries and prospective-student registration." />
+<img src="assets/cover.svg" width="100%" alt="Prime Prep chatbot. Python, Instagram API." />
 
 # Prime Prep · Instagram chatbot
 
